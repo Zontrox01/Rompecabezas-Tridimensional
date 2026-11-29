@@ -1,4 +1,4 @@
-# Rompecabezas de cubos
+# Rompecabezas Tridimensional
 
 Rompecabezas 3D en Python + PySide6 + OpenGL. Hay 27 cubos que se unen entre sí con tetones y agujeros y
 con ellos se forman cuatro figuras, de menor a mayor dificultad:

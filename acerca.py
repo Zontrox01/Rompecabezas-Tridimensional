@@ -1,6 +1,6 @@
 """Datos del cuadro «Acerca de…» (sin Qt, para poder comprobarlos sin pantalla)."""
 
-NOMBRE = 'Rompecabezas de cubos'
+NOMBRE = 'Rompecabezas tridimensional'
 VERSION = '1.0'
 AUTOR = 'Luis Miguel Ramos'
 ENLACE = 'https://github.com/Zontrox01'

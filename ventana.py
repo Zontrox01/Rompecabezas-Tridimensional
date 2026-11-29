@@ -128,7 +128,7 @@ class Ventana(QMainWindow):
     # ---------- refresco
     def refrescar(self):
         self.vt.tablero = self.p.tablero
-        self.setWindowTitle('Rompecabezas de cubos — %s' % self.p.etiqueta_nivel())
+        self.setWindowTitle('Rompecabezas Tridimensional — %s' % self.p.etiqueta_nivel())
         self._rellenar_bandeja()
         self._actualizar_vistas()
     def _rellenar_bandeja(self):

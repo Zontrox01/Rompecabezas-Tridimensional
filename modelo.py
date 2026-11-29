@@ -1,4 +1,4 @@
-"""Modelo del rompecabezas de cubos (sin interfaz grafica).
+"""Modelo del rompecabezas tridimensional (sin interfaz grafica).
 
 Ejes del mundo: x = derecha, y = arriba, z = hacia el observador (delante).
 Caras de cada pieza: c1 Arriba, c2 Abajo, c3 Izquierda, c4 Derecha, c5 Delante, c6 Detras.

@@ -329,7 +329,7 @@ def menu_ayuda():
     v.a_ayuda.triggered.fns[0](); assert Aviso.ultimo and 'No se pudo abrir' in Aviso.ultimo[1]
     Aviso.acerca = None; v.a_acerca.triggered.fns[0]()
     titulo, texto = Aviso.acerca
-    assert 'Rompecabezas de cubos' in titulo and 'Versión 1.0' in texto and 'Luis Miguel Ramos' in texto
+    assert 'Rompecabezas tridimensional' in titulo and 'Versión 1.0' in texto and 'Luis Miguel Ramos' in texto
     assert '<a href="https://github.com/Zontrox01">Luis Miguel Ramos</a>' in texto
     assert acerca.VERSION == '1.0'
     print('menu Ayuda: guia en el navegador (con aviso si falta o no abre) y Acerca de con version 1.0 y enlace del autor: OK')
