@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "tipo": "diseno_stl",
+ "medidas": {
+  "lado": 30.0,
+  "radio_teton": 2.6,
+  "largo_teton": 3.3,
+  "holgura": 0.1,
+  "prof_extra": 0.4,
+  "segmentos": 32,
+  "desplazamiento_auto": true,
+  "desplazamiento": 7.5
+ },
+ "vista": {
+  "alambre": true
+ }
+}
